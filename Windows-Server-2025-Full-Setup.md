@@ -31,7 +31,7 @@ Please note that Neodock does not know your environment and any changes to it ar
 7. Open a new command prompt and change to the root of your E:\ drive  (typically "E:" and then "cd E:\" as two commands) 
 7. Type the following command to pull the latest repository for Neodock Recipes from GitHub:
 ```
-git fetch https://github.com/neodock/recipes.git E:\recipes
+git clone https://github.com/neodock/recipes.git E:\recipes
 ```
 9. Run the following command to diagnose your PHP installation, and follow any instructions provided to complete prerequisites:
 ```
