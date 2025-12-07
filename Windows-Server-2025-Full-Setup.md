@@ -26,7 +26,7 @@ Please note that Neodock does not know your environment and any changes to it ar
 2. Install the MS ODBC drivers for SQL Server.  Reboot if prompted.
 3. Install the Git CLI for Windows.  Default options should work, but suggest installing to E:\git instead of under C:\Program Files
 4. Extract the PHP NTS zip file to E:\php   Make sure that there are no extraneous folders, etc. and that php.exe is found at E:\php\php.exe. 
-5. Extract the SQL Server driver DLLs (note: NTS) needed for both sqlsrv and pdo_sqlsrv into E:\php\ext
+5. Extract the SQL Server driver DLLs only (note: NTS) needed for both sqlsrv and pdo_sqlsrv into E:\php\ext
 6. Open a command prompt and run "E:\php\php.exe -v" and verify that it does not fault
 7. Open a new command prompt and change to the root of your E:\ drive  (typically "E:" and then "cd E:\" as two commands) 
 7. Type the following command to pull the latest repository for Neodock Recipes from GitHub:
