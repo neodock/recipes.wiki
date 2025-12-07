@@ -14,4 +14,6 @@ Please note that Neodock does not know your environment and any changes to it ar
 6. Reboot the Server.
 7. Create a E:\Installers folder to hold the downloads of the software and other dependencies you will need.
 8. Obtain the latest Windows 64-bit Non-Thread Safe (NTS) ZIP distribution of PHP from [php.net](https://www.php.net), and save this to the E:\Installers folder.
-9. Obtain the latest revision of the Visual Studio C++ 17 64-bit runtime from Microsoft [microsoft.com](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)
+9. Obtain the latest revision of the Visual Studio C++ 17 64-bit runtime from Microsoft [microsoft.com](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version) and save this to the E:\Installers folder
+10. Obtain the latest PHP-compatible SQL Server PDO and base drivers from PECL.  Download the latest Windows version that matches your PHP build, 64-bit and NTS and put it in E:\Installers.  [pecl.net](https://pecl.php.net/package/sqlsrv).  Note: browse to the desired version and then add /windows to the URL to get to the DLL download options.  For example, https://pecl.php.net/package/sqlsrv/5.12.0/windows...
+11. Obtain the latest ODBC SQL Server driver that is compatible with the version that you are running.  This is usually MS ODBC Driver 17 or later.   [microsoft.com](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server)
