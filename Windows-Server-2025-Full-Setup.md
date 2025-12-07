@@ -11,7 +11,7 @@ Please note that Neodock does not know your environment and any changes to it ar
 1. Image or build a new Windows Server 2025 server.  We used Server 2025 Datacenter (with GUI) 24H2 for these instructions.
 2. Ensure that all Windows Updates,  Driver Updates and other patches are current and installed, and that the system has been rebooted.
 3. Start Disk Management.   Online, Initialize (use GPT) and Format (NTFS) a disk to install Neodock Recipes and it's dependencies.  We will assume E: for the instructions.
-4. Open This PC, right click on the new E: drive.  Go to the Security tab, click Advanced (elevating, if needed) and recursively remove the CREATOR OWNER permission on the drive.  Note: it is not enough to try to do this at a folder/subfolder level - this MUST be performed at the disk level, and should be performed before any files or folders are created on the drive.
+4. Open This PC, right click on the new E: drive.  Go to the Security tab, click Advanced (elevating, if needed) and recursively remove the CREATOR OWNER permission on the drive.  Note: it is not enough to try to do this at a folder/subfolder level - this MUST be performed at the disk level, and should be performed before any files or folders are created on the drive.  You should also provide the Read/Execute and Modify (all privs other than Full Control) for either your Users group or the identity that you will use to perform the install.
 5. To reset permissions on the Recycle Bin that are now corrupt, create a file on the E: drive (right click -> new text file), delete it and then Empty the recycle bin.
 6. Reboot the Server.
 7. Create a E:\Installers folder to hold the downloads of the software and other dependencies you will need.
@@ -25,7 +25,7 @@ Please note that Neodock does not know your environment and any changes to it ar
 1. Install the VC++ 64-bit Runtime.  Reboot if prompted.
 2. Install the MS ODBC drivers for SQL Server.  Reboot if prompted.
 3. Install the Git CLI for Windows.  Default options should work, but suggest installing to E:\git instead of under C:\Program Files
-4. Extract the PHP NTS zip file to E:\php   Make sure that there are no extraneous folders, etc. and that php.exe is found at E:\php\php.exe. 
+4. Extract the PHP NTS zip file to E:\php   Make sure that there are no extraneous folders, etc. and that php.exe is found at E:\php\php.exe.   Also copy either the php.ini-development or php.ini-production file as php.ini in your E:\php directory. 
 5. Extract the SQL Server driver DLLs only (note: NTS) needed for both sqlsrv and pdo_sqlsrv into E:\php\ext
 6. Open a command prompt and run "E:\php\php.exe -v" and verify that it does not fault
 7. Open a new command prompt and change to the root of your E:\ drive  (typically "E:" and then "cd E:\" as two commands) 
