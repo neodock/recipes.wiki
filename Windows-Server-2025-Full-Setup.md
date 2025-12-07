@@ -57,7 +57,7 @@ E:\php\php.exe E:\recipes\setup\diagnose.php
 - FastCGIModule
 - E:\php\php-cgi.exe
 - PHP
-When asked, say 'yes' to create a new module handler.
+- When asked, say 'yes' to create a new module handler.
 14. Copy the sample configuration_local.php file from the E:\recipes\setup folder and place it at the root of the project (E:\recipes).  Edit any settings that you need to for your environment, access permissions, database connections, etc.
 15. Perform an iisreset
 16. Browse to your site and verify that the site loads
