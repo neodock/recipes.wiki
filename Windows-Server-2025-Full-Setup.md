@@ -37,3 +37,16 @@ git clone https://github.com/neodock/recipes.git E:\recipes
 ```
 E:\php\php.exe E:\recipes\setup\diagnose.php
 ```
+10. Go to Server Manager -> Add Roles and Features.   Add the Web Server (IIS) Role with the following dependent Role Services enabled:
+- Default Document
+- Directory Browsing
+- HTTP Errors
+- Static Content
+- HTTP Redirection
+- HTTP Logging
+- Static Content Compression
+- Request Filtering
+- IP and Domain Restrictions
+- Application Initialization
+- CGI
+- WebSocket Protocol
