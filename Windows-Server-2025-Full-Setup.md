@@ -50,3 +50,14 @@ E:\php\php.exe E:\recipes\setup\diagnose.php
 - Application Initialization
 - CGI
 - WebSocket Protocol
+11. Open Internet Information Services (IIS) Manager
+12. Create a new Site (it is not recommended to use Default Website) and setup your desired hostname, bindings, port, protocol.  Bind the site to E:\recipes\public
+13. In the Site, go to Handler Mappings, and add a Module Mapping.
+- *.php
+- FastCGIModule
+- E:\php\php-cgi.exe
+- PHP
+When asked, say 'yes' to create a new module handler.
+14. Copy the sample configuration_local.php file from the E:\recipes\setup folder and place it at the root of the project (E:\recipes).  Edit any settings that you need to for your environment, access permissions, database connections, etc.
+15. Perform an iisreset
+16. Browse to your site and verify that the site loads
