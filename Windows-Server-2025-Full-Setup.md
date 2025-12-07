@@ -33,7 +33,7 @@ Please note that Neodock does not know your environment and any changes to it ar
 ```
 git pull https://github.com/neodock/recipes.git E:\recipes
 ```
-8. Run the following command to diagnose your PHP installation, and follow any instructions provided to complete prerequisites:
+9. Run the following command to diagnose your PHP installation, and follow any instructions provided to complete prerequisites:
 ```
 E:\php\php.exe E:\recipes\setup\diagnose.php
 ```
