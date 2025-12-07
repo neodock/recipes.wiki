@@ -60,4 +60,5 @@ E:\php\php.exe E:\recipes\setup\diagnose.php
 - When asked, say 'yes' to create a new module handler.
 14. Copy the sample configuration_local.php file from the E:\recipes\setup folder and place it at the root of the project (E:\recipes).  Edit any settings that you need to for your environment, access permissions, database connections, etc.
 15. Perform an iisreset
+16. Open your SQL Server Management Studio or other db admin tool.  Login with an account that has database creation permissions.  Open and run the create.sql file in the db folder under the project root.
 16. Browse to your site and verify that the site loads
